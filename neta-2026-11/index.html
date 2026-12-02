@@ -229,6 +229,7 @@
   .kv { display:flex; justify-content:space-between; gap:10px; font-size:13.5px; padding:6px 0; border-top:1px dashed var(--grid); }
   .kv b { font-variant-numeric:tabular-nums; }
   @media (max-width: 780px) { .duo { grid-template-columns:1fr; } }
+  @media print { section { break-inside:auto !important; page-break-inside:auto !important; } .duo { grid-template-columns:1fr 1fr !important; gap:10px; } .duo .big { font-size:22px; } .duo .goal { font-size:11px; margin-bottom:8px; } .kv { font-size:11px; padding:3px 0; } .camp { font-size:10px; padding:1px 7px; } .page > section:last-of-type { break-before:page; } }
 </style>
 </head>
 <body>
